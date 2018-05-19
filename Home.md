@@ -30,3 +30,11 @@ pip install git+https://github.com/jstaf/ezldap.git
 pip install pytest pytest-docker pytest-cov docker-compose
 pytest
 ```
+
+recipes
+=================================================
+
+These are a set of "recipes" designed to demonstrate common use cases of this package:
+
+* [Python recipes](https://github.com/jstaf/ezldap/wiki/Python-recipes)
+* [Bash recipes](https://github.com/jstaf/ezldap/wiki/Bash-recipes)

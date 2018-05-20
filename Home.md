@@ -26,6 +26,7 @@ It is *highly* suggested to run the tests if you will be working with the develo
 ```bash
 # install github release
 pip install git+https://github.com/jstaf/ezldap.git
+ezldap config
 
 # to run tests
 pip install pytest pytest-docker pytest-cov docker-compose

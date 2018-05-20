@@ -17,6 +17,7 @@ To install ezldap, just use pip:
 
 ```bash
 pip install ezldap
+ezldap config
 ```
 
 To install the development version from Github. 

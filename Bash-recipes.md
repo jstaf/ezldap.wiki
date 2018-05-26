@@ -464,7 +464,7 @@ objectClass "sldfjsldjfl" not found.
 
 # A note on security
 
-ezldap tries to do things the right way. It will attempt to force a StartTLS connection in all cases, and connecting to an `ldaps://` URI or over port 636 will connect using SSL. Encryption is preferred by default. That said, one of the configuration options is to specify your bind password as part of the config. *I highly recommend leaving this option blank.* This would store your bind password in plaintext in `~/.ezldap/config.yml`. Don't do it! (The option is there purely for convenience while testing and maybe if you wanted to add a huge swath of users from the command line.)
+ezldap tries to do things the right way. It will attempt to force a StartTLS operation before binding in all cases, and connecting to an `ldaps://` URI or over port 636 will connect using SSL. Encryption is preferred by default. A cleartext bind will only be performed if the server supports neither StartTLS or SSL (and it will warn you when it does so!). That said, one of the configuration options is to specify your bind password as part of the config. *I highly recommend leaving this option blank.* This would store your bind password in plaintext in `~/.ezldap/config.yml`. Don't do it! (The option is there purely for convenience while testing and maybe if you wanted to add a huge swath of users from the command line.)
 
 Instead of specifying your password using `ezldap config`, just leave the bind password field blank to be prompted for your password every time you perform a bind using the bind DN (typically the directory manager). If you've already specified a password and want to remove it, just delete the corresponding value for `bindpw` in `~/.ezldap/config.yml`.
 

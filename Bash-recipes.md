@@ -1,6 +1,6 @@
 ezldap provides a command-line client that attempts to mimic the Python API as closely as possible. The goal is to make common LDAP operations available via the command-line.
 
-## Configure `ezldap` before use:
+# Configure `ezldap` before use:
 
 Both the Python API and the command line client use a set of config values and LDIF templates stored in `~/.ezldap/`. To create these configs, run the following command:
 
@@ -19,7 +19,7 @@ Host base dn [ou=Hosts,dc=ezldap,dc=io]:
 Default home directory for new users [/home]: 
 ```
 
-## Delete your ezldap configuration
+### Delete your ezldap configuration
 
 ```bash
 rm -r ~/.ezldap
@@ -27,7 +27,7 @@ rm -r ~/.ezldap
 
 Easy.
 
-## Try out ezldap against a test LDAP server
+### Try out ezldap against a test LDAP server
 
 Assuming you've got Docker installed, you can start a test LDAP instance with the following (Bind DN is `cn=Manager,dc=ezldap,dc=io`, bind password is `password`, the URI to bind to is `ldap:///`):
 

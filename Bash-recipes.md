@@ -1,6 +1,6 @@
 ezldap provides a command-line client that attempts to mimic the Python API as closely as possible. The goal is to make common LDAP operations available via the command-line.
 
-# Configure `ezldap` before use:
+# Configure ezldap before use:
 
 Both the Python API and the command line client use a set of config values and LDIF templates stored in `~/.ezldap/`. To create these configs, run the following command:
 
